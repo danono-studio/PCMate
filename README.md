@@ -4,7 +4,7 @@
 
 A free Windows 10 / 11 assistant for gamers. Rate your Where Winds Meet gear, see what fills your drive, check whether your PC can run a game, and clean up without losing files.
 
-**[⬇️ Download the latest version](https://github.com/danono-studio/PCMate/releases/latest)** · Version 2.0 · 64-bit · Traditional Chinese, Simplified Chinese, English
+**[⬇️ Download the latest version](https://github.com/danono-studio/PCMate/releases/latest)** · Version 2.1 · 64-bit · Traditional Chinese, Simplified Chinese, English
 
 ![Home page](https://raw.githubusercontent.com/danono-studio/PCMate/main/docs/en-home.png)
 
@@ -36,12 +36,12 @@ A free Windows 10 / 11 assistant for gamers. Rate your Where Winds Meet gear, se
 ## 📥 How to install
 
 **Installer (recommended)**
-1. Open **[Releases](https://github.com/danono-studio/PCMate/releases/latest)** and download `PCMate_Setup_v2.0_x64.exe`.
+1. Open **[Releases](https://github.com/danono-studio/PCMate/releases/latest)** and download `PCMate_Setup_v2.1_x64.exe`.
 2. Run it and follow the steps. No administrator rights are needed to install; you can pick the folder.
 3. Open PC Mate from the Start menu. To remove it: Settings → Apps → Installed apps → PC Mate.
 
 **Portable (no install)**
-1. Download `PCMate-v2.0-win-x64.zip` from the same page.
+1. Download `PCMate-v2.1-win-x64.zip` from the same page.
 2. Right-click the zip and choose **Extract All**. Do not run it from inside the zip.
 3. Open the folder and run `PCMate.exe`.
 
@@ -75,6 +75,7 @@ Needs Windows 10 (version 2004 or later) or Windows 11, and Microsoft Edge WebVi
 
 ## 🆕 Changelog
 
+- **2.1**: Two weapons of one type (Bellstrike - Bolt) no longer replace each other, clearer Path and build type choice, weapon type on the weapon slots.
 - **2.0**: Installer (Setup.exe) next to the portable zip. Ink-wash share card with QR code, AI image prompt, min-attack and dual-switch gear rating, compare a new item, AI import of English and Vietnamese names.
 - **1.9.9**: Required updates at startup, gear damage estimate, move names up to 2.5, part price history, weekly report, plain-language folder notes, help on every page.
 - **1.9.8**: Donate button. PC Mate moved to danono-studio/PCMate, so v1.9.7 and older must download this version by hand once.
@@ -188,7 +189,7 @@ Needs Windows 10 (version 2004 or later) or Windows 11, and Microsoft Edge WebVi
 
 給玩家用的免費 Windows 10 / 11 電腦小幫手。算燕雲十六聲的裝備畢業率、看 C 槽被誰吃掉、查電腦跑不跑得動遊戲，清理也不怕刪錯。
 
-**[⬇️ 下載最新版](https://github.com/danono-studio/PCMate/releases/latest)**・版本 2.0・64 位元・繁體中文、簡體中文、英文
+**[⬇️ 下載最新版](https://github.com/danono-studio/PCMate/releases/latest)**・版本 2.1・64 位元・繁體中文、簡體中文、英文
 
 ![首頁](https://raw.githubusercontent.com/danono-studio/PCMate/main/docs/zh-tw-home.png)
 
@@ -220,12 +221,12 @@ Needs Windows 10 (version 2004 or later) or Windows 11, and Microsoft Edge WebVi
 ### 📥 怎麼安裝
 
 **安裝版（推薦）**
-1. 打開 **[Releases](https://github.com/danono-studio/PCMate/releases/latest)**，下載 `PCMate_Setup_v2.0_x64.exe`。
+1. 打開 **[Releases](https://github.com/danono-studio/PCMate/releases/latest)**，下載 `PCMate_Setup_v2.1_x64.exe`。
 2. 執行後照畫面指示安裝，不需要系統管理員權限，也可以自己選安裝位置。
 3. 從開始功能表打開 PC Mate。要移除時：設定 → 應用程式 → 已安裝的應用程式 → PC Mate。
 
 **免安裝版**
-1. 在同一頁下載 `PCMate-v2.0-win-x64.zip`。
+1. 在同一頁下載 `PCMate-v2.1-win-x64.zip`。
 2. 在 zip 上按右鍵，選「解壓縮全部」。不要直接在壓縮檔裡執行。
 3. 打開資料夾，執行 `PCMate.exe`。
 
@@ -259,6 +260,7 @@ Get-FileHash .\PCMate.exe -Algorithm SHA256
 
 ### 🆕 更新紀錄
 
+- **2.1**：鳴金·霆兩把槍不再互相蓋掉、流派和大外／小外改成大按鈕、武器格子標出武器種類。
 - **2.0**：安裝版（Setup.exe），免安裝版繼續提供。水墨風分享卡和 QR Code、AI 生圖提示詞、小外流和雙切畢業率、新裝備比較、AI 匯入英文和越南文名稱。
 - **1.9.9**：開啟時先更新、換詞條傷害估算、招式名稱到 2.5 版、零件價格走勢、每週報告、資料夾白話說明、每頁都有說明。
 - **1.9.8**：新增贊助按鈕。搬到 danono-studio/PCMate，v1.9.7 以前的版本需要手動下載一次。
@@ -279,7 +281,7 @@ Get-FileHash .\PCMate.exe -Algorithm SHA256
 
 给玩家用的免费 Windows 10 / 11 电脑小帮手。算燕云十六声的装备毕业率、看 C 盘被谁吃掉、查电脑跑不跑得动游戏，清理也不怕删错。
 
-**[⬇️ 下载最新版](https://github.com/danono-studio/PCMate/releases/latest)**・版本 2.0・64 位・繁体中文、简体中文、英文
+**[⬇️ 下载最新版](https://github.com/danono-studio/PCMate/releases/latest)**・版本 2.1・64 位・繁体中文、简体中文、英文
 
 ![首页](https://raw.githubusercontent.com/danono-studio/PCMate/main/docs/zh-cn-home.png)
 
@@ -311,12 +313,12 @@ Get-FileHash .\PCMate.exe -Algorithm SHA256
 ### 📥 怎么安装
 
 **安装版（推荐）**
-1. 打开 **[Releases](https://github.com/danono-studio/PCMate/releases/latest)**，下载 `PCMate_Setup_v2.0_x64.exe`。
+1. 打开 **[Releases](https://github.com/danono-studio/PCMate/releases/latest)**，下载 `PCMate_Setup_v2.1_x64.exe`。
 2. 运行后照画面指示安装，不需要管理员权限，也可以自己选安装位置。
 3. 从开始功能表打开 PC Mate。要移除时：设置 → 应用程序 → 安装的应用 → PC Mate。
 
 **免安装版**
-1. 在同一页下载 `PCMate-v2.0-win-x64.zip`。
+1. 在同一页下载 `PCMate-v2.1-win-x64.zip`。
 2. 在 zip 上按右键，选「全部解压缩」。不要直接在压缩文件里运行。
 3. 打开文件夹，运行 `PCMate.exe`。
 
@@ -350,6 +352,7 @@ Get-FileHash .\PCMate.exe -Algorithm SHA256
 
 ### 🆕 更新记录
 
+- **2.1**：鸣金·霆两把枪不再互相盖掉、流派和大外／小外改成大按钮、武器格子标出武器种类。
 - **2.0**：安装版（Setup.exe），免安装版继续提供。水墨风分享卡和 QR Code、AI 生图提示词、小外流和双切毕业率、新装备比较、AI 导入英文和越南文名称。
 - **1.9.9**：打开时先更新、换词条伤害估算、招式名称到 2.5 版、零件价格走势、每周报告、文件夹白话说明、每页都有说明。
 - **1.9.8**：添加赞助按钮。搬到 danono-studio/PCMate，v1.9.7 以前的版本需要手动下载一次。
