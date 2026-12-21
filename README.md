@@ -1,10 +1,8 @@
 # 🐱 PC Mate
 
-**English** ｜ [繁體中文](#繁體中文) ｜ [简体中文](#简体中文)
-
 A free Windows 10 / 11 assistant for gamers. Rate your Where Winds Meet gear, see what fills your drive, check whether your PC can run a game, and clean up without losing files.
 
-**[⬇️ Download the latest version](https://github.com/danono-studio/PCMate/releases/latest)** · Version 2.1 · 64-bit · Traditional Chinese, Simplified Chinese, English
+**[⬇️ Download the latest version](https://github.com/danono-studio/PCMate/releases/latest)** · Version 2.2 · 64-bit · Traditional Chinese, Simplified Chinese, English
 
 ![Home page](https://raw.githubusercontent.com/danono-studio/PCMate/main/docs/en-home.png)
 
@@ -13,6 +11,7 @@ A free Windows 10 / 11 assistant for gamers. Rate your Where Winds Meet gear, se
 **Where Winds Meet**
 - 🐲 **Gear rating**: drop in screenshots of your gear to get a rating, the affixes to replace and an estimated damage gain.
 - 🎯 **Gameplay analysis**: prepares a prompt and picture sheets for the AI you already use, then keeps the scores and mistakes.
+- 🚢 **Boat cost calculator**: what the Mirage and Radiance Boats still need, and roughly what that costs in seven currencies.
 
 **Games**
 - 🎮 **Game library**: size, covers and save locations across Steam, Epic, Xbox, GOG, EA, Ubisoft and Battle.net.
@@ -36,12 +35,12 @@ A free Windows 10 / 11 assistant for gamers. Rate your Where Winds Meet gear, se
 ## 📥 How to install
 
 **Installer (recommended)**
-1. Open **[Releases](https://github.com/danono-studio/PCMate/releases/latest)** and download `PCMate_Setup_v2.1_x64.exe`.
+1. Open **[Releases](https://github.com/danono-studio/PCMate/releases/latest)** and download `PCMate_Setup_v2.2_x64.exe`.
 2. Run it and follow the steps. No administrator rights are needed to install; you can pick the folder.
 3. Open PC Mate from the Start menu. To remove it: Settings → Apps → Installed apps → PC Mate.
 
 **Portable (no install)**
-1. Download `PCMate-v2.1-win-x64.zip` from the same page.
+1. Download `PCMate-v2.2-win-x64.zip` from the same page.
 2. Right-click the zip and choose **Extract All**. Do not run it from inside the zip.
 3. Open the folder and run `PCMate.exe`.
 
@@ -75,6 +74,7 @@ Needs Windows 10 (version 2004 or later) or Windows 11, and Microsoft Edge WebVi
 
 ## 🆕 Changelog
 
+- **2.2**: Boat cost calculator, Tank and Custom builds, missing affixes no longer raise the gear rating, screenshot picker fixed, clearer Recycle Bin, backups include gear sets and analyses.
 - **2.1**: Two weapons of one type (Bellstrike - Bolt) no longer replace each other, clearer Path and build type choice, weapon type on the weapon slots.
 - **2.0**: Installer (Setup.exe) next to the portable zip. Ink-wash share card with QR code, AI image prompt, min-attack and dual-switch gear rating, compare a new item, AI import of English and Vietnamese names.
 - **1.9.9**: Required updates at startup, gear damage estimate, move names up to 2.5, part price history, weekly report, plain-language folder notes, help on every page.
@@ -182,190 +182,6 @@ Needs Windows 10 (version 2004 or later) or Windows 11, and Microsoft Edge WebVi
 - Fixed: Xbox `Shaders` / `GameSave` folders no longer appear as games, and save detection now searches deeper in *Documents*.
 
 </details>
-
----
-
-## 繁體中文
-
-給玩家用的免費 Windows 10 / 11 電腦小幫手。算燕雲十六聲的裝備畢業率、看 C 槽被誰吃掉、查電腦跑不跑得動遊戲，清理也不怕刪錯。
-
-**[⬇️ 下載最新版](https://github.com/danono-studio/PCMate/releases/latest)**・版本 2.1・64 位元・繁體中文、簡體中文、英文
-
-![首頁](https://raw.githubusercontent.com/danono-studio/PCMate/main/docs/zh-tw-home.png)
-
-### ✨ 能做什麼
-
-**燕雲十六聲**
-- 🐲 **裝備畢業率**：拉進裝備截圖，就會算出畢業率、該換的詞條，還會估算傷害差多少。
-- 🎯 **打法分析**：幫你準備好提示詞和畫面，交給你自己的 AI，再把評分和失誤記下來。
-
-**玩遊戲**
-- 🎮 **我的遊戲**：Steam、Epic、Xbox、GOG、EA、Ubisoft、Battle.net 的大小、封面和存檔位置。
-- 🖥️ **遊戲跑得動嗎**：拿遊戲需求跟你的電腦比。
-- ⚡ **遊戲前準備**：關掉你勾選的背景程式，玩完再幫你打開。
-
-**保養電腦**
-- 💽 **C 槽被誰吃掉**：用圖看最大的資料夾，並用白話說明那是什麼。
-- 📅 **每週報告**：看這週多了什麼。
-- 🧹 **清理垃圾**：只先勾安全的項目，檔案會放進資源回收筒。
-- 🎬 **影片整理**：找出佔空間的遊戲錄影和其他影片。
-- 🔧 **電腦配備**：零件、跑分、效能排行、升級試算和台灣價格走勢。
-- 🔄 **軟體更新、記憶體、開機程式、網路測速和 RGB 燈光。**
-
-| 裝備畢業率 | C 槽被誰吃掉 | 電腦配備 |
-|---|---|---|
-| ![裝備畢業率](https://raw.githubusercontent.com/danono-studio/PCMate/main/docs/zh-tw-gear.png) | ![C 槽](https://raw.githubusercontent.com/danono-studio/PCMate/main/docs/zh-tw-space.png) | ![電腦配備](https://raw.githubusercontent.com/danono-studio/PCMate/main/docs/zh-tw-hardware.png) |
-
-<sub>截圖內容為示意資料。</sub>
-
-### 📥 怎麼安裝
-
-**安裝版（推薦）**
-1. 打開 **[Releases](https://github.com/danono-studio/PCMate/releases/latest)**，下載 `PCMate_Setup_v2.1_x64.exe`。
-2. 執行後照畫面指示安裝，不需要系統管理員權限，也可以自己選安裝位置。
-3. 從開始功能表打開 PC Mate。要移除時：設定 → 應用程式 → 已安裝的應用程式 → PC Mate。
-
-**免安裝版**
-1. 在同一頁下載 `PCMate-v2.1-win-x64.zip`。
-2. 在 zip 上按右鍵，選「解壓縮全部」。不要直接在壓縮檔裡執行。
-3. 打開資料夾，執行 `PCMate.exe`。
-
-兩種都會自動更新，設定也是共用的。
-
-**出現「Windows 已保護您的電腦」？** PC Mate 還沒有買程式碼簽章，所以 Windows 不認識它。按「其他資訊」，再按「仍要執行」。想先確認檔案沒被改過，可以跟同資料夾的 `SHA256.txt` 比對：
-
-```powershell
-Get-FileHash .\PCMate.exe -Algorithm SHA256
-```
-
-需要 Windows 10（2004 版以上）或 Windows 11，以及 Microsoft Edge WebView2，大部分電腦都已經有了。
-
-### ❓ 常見問題
-
-**要錢嗎？** 不用，全部功能免費。想支持作者可以[點這裡贊助](https://ko-fi.com/danonostudio)，信用卡、Apple Pay、Google Pay（看裝置）和 PayPal 都可以。連結會打開 Ko-fi，這是讓大家贊助創作者的網站。
-
-**會刪掉我的檔案嗎？** 清掉的檔案會放進資源回收筒，清空之前都救得回來。遊戲存檔受到保護。
-
-**會收集資料嗎？** 不會。截圖和報告只留在你的電腦。只有檢查更新、讀 Steam 遊戲頁、查價格、測速，以及打開你點的連結時才會連網。
-
-**為什麼一定要更新？** 遊戲資料和修正要更新後才有。每次下載都會先核對 SHA-256 才安裝。沒網路時照常能用。
-
-**畢業率和傷害估算是官方的嗎？** 不是。資料來自玩家網站和玩家實測，適合打 BOSS 時參考。論劍的資料還在收集。
-
-**會自動裝驅動或 BIOS 嗎？** 不會，只給官方網站的連結。
-
-**有公開原始碼嗎？** 沒有，這裡只放程式和說明。
-
-**遇到問題？** 按程式裡的「意見回饋」，或到 [GitHub Issues](https://github.com/danono-studio/PCMate/issues) 留言。
-
-### 🆕 更新紀錄
-
-- **2.1**：鳴金·霆兩把槍不再互相蓋掉、流派和大外／小外改成大按鈕、武器格子標出武器種類。
-- **2.0**：安裝版（Setup.exe），免安裝版繼續提供。水墨風分享卡和 QR Code、AI 生圖提示詞、小外流和雙切畢業率、新裝備比較、AI 匯入英文和越南文名稱。
-- **1.9.9**：開啟時先更新、換詞條傷害估算、招式名稱到 2.5 版、零件價格走勢、每週報告、資料夾白話說明、每頁都有說明。
-- **1.9.8**：新增贊助按鈕。搬到 danono-studio/PCMate，v1.9.7 以前的版本需要手動下載一次。
-- **1.9.7**：聖誕造型、下雪和音樂盒，遊戲錄影有縮圖。
-- **1.9.6**：下載太慢時可以改從網頁更新，更新說明會用你的語言。
-- **1.9.5**：遊戲錄影整理、自動使用 Windows 的語言、新功能視窗。
-- **1.9.4**：C 槽空間地圖、遊戲前準備、硬碟健康提醒。
-- **1.9.3**：修正主題面板被切掉、文字太淡。
-- **1.9.2**：白色和深色毛玻璃外觀，關閉程式更安全，設定更不容易壞。
-- **1.9.1**：每頁可以切換列表或格子，回收筒可以全選。
-- **1.9.0**：清掉的檔案改放資源回收筒，找得到官方啟動器的燕雲十六聲，新增意見回饋。
-
-1.8.0 以前的紀錄在上面的英文區塊。
-
----
-
-## 简体中文
-
-给玩家用的免费 Windows 10 / 11 电脑小帮手。算燕云十六声的装备毕业率、看 C 盘被谁吃掉、查电脑跑不跑得动游戏，清理也不怕删错。
-
-**[⬇️ 下载最新版](https://github.com/danono-studio/PCMate/releases/latest)**・版本 2.1・64 位・繁体中文、简体中文、英文
-
-![首页](https://raw.githubusercontent.com/danono-studio/PCMate/main/docs/zh-cn-home.png)
-
-### ✨ 能做什么
-
-**燕云十六声**
-- 🐲 **装备毕业率**：拉进装备截图，就会算出毕业率、该换的词条，还会估算伤害差多少。
-- 🎯 **打法分析**：帮你准备好提示词和画面，交给你自己的 AI，再把评分和失误记下来。
-
-**玩游戏**
-- 🎮 **我的游戏**：Steam、Epic、Xbox、GOG、EA、Ubisoft、Battle.net 的大小、封面和存档位置。
-- 🖥️ **游戏跑得动吗**：拿游戏需求跟你的电脑比。
-- ⚡ **游戏前准备**：关掉你勾选的后台程序，玩完再帮你打开。
-
-**保养电脑**
-- 💽 **C 盘被谁吃掉**：用图看最大的文件夹，并用白话说明那是什么。
-- 📅 **每周报告**：看这周多了什么。
-- 🧹 **清理垃圾**：只先勾安全的项目，文件会放进回收站。
-- 🎬 **视频整理**：找出占空间的游戏录像和其他视频。
-- 🔧 **电脑配置**：零件、跑分、性能排行、升级试算和台湾价格走势。
-- 🔄 **软件更新、内存、开机启动项、网络测速和 RGB 灯光。**
-
-| 装备毕业率 | C 盘被谁吃掉 | 电脑配置 |
-|---|---|---|
-| ![装备毕业率](https://raw.githubusercontent.com/danono-studio/PCMate/main/docs/zh-cn-gear.png) | ![C 盘](https://raw.githubusercontent.com/danono-studio/PCMate/main/docs/zh-cn-space.png) | ![电脑配置](https://raw.githubusercontent.com/danono-studio/PCMate/main/docs/zh-cn-hardware.png) |
-
-<sub>截图内容为示意数据。</sub>
-
-### 📥 怎么安装
-
-**安装版（推荐）**
-1. 打开 **[Releases](https://github.com/danono-studio/PCMate/releases/latest)**，下载 `PCMate_Setup_v2.1_x64.exe`。
-2. 运行后照画面指示安装，不需要管理员权限，也可以自己选安装位置。
-3. 从开始功能表打开 PC Mate。要移除时：设置 → 应用程序 → 安装的应用 → PC Mate。
-
-**免安装版**
-1. 在同一页下载 `PCMate-v2.1-win-x64.zip`。
-2. 在 zip 上按右键，选「全部解压缩」。不要直接在压缩文件里运行。
-3. 打开文件夹，运行 `PCMate.exe`。
-
-两种都会自动更新，设置也是共用的。
-
-**出现「Windows 已保护您的电脑」？** PC Mate 还没有买代码签名，所以 Windows 不认识它。按「其他信息」，再按「仍要运行」。想先确认文件没被改过，可以跟同文件夹的 `SHA256.txt` 比对：
-
-```powershell
-Get-FileHash .\PCMate.exe -Algorithm SHA256
-```
-
-需要 Windows 10（2004 版以上）或 Windows 11，以及 Microsoft Edge WebView2，大部分电脑都已经有了。
-
-### ❓ 常见问题
-
-**要钱吗？** 不用，全部功能免费。想支持作者可以[点这里赞助](https://ko-fi.com/danonostudio)，信用卡、Apple Pay、Google Pay（看设备）和 PayPal 都可以。链接会打开 Ko-fi，这是让大家赞助创作者的网站。
-
-**会删掉我的文件吗？** 清掉的文件会放进回收站，清空之前都救得回来。游戏存档受到保护。
-
-**会收集数据吗？** 不会。截图和报告只留在你的电脑。只有检查更新、读 Steam 游戏页、查价格、测速，以及打开你点的链接时才会联网。
-
-**为什么一定要更新？** 游戏数据和修正要更新后才有。每次下载都会先核对 SHA-256 才安装。没网络时照常能用。
-
-**毕业率和伤害估算是官方的吗？** 不是。数据来自玩家网站和玩家实测，适合打 Boss 时参考。论剑的数据还在收集。
-
-**会自动装驱动或 BIOS 吗？** 不会，只给官方网站的链接。
-
-**有公开源代码吗？** 没有，这里只放程序和说明。
-
-**遇到问题？** 按程序里的「意见反馈」，或到 [GitHub Issues](https://github.com/danono-studio/PCMate/issues) 留言。
-
-### 🆕 更新记录
-
-- **2.1**：鸣金·霆两把枪不再互相盖掉、流派和大外／小外改成大按钮、武器格子标出武器种类。
-- **2.0**：安装版（Setup.exe），免安装版继续提供。水墨风分享卡和 QR Code、AI 生图提示词、小外流和双切毕业率、新装备比较、AI 导入英文和越南文名称。
-- **1.9.9**：打开时先更新、换词条伤害估算、招式名称到 2.5 版、零件价格走势、每周报告、文件夹白话说明、每页都有说明。
-- **1.9.8**：添加赞助按钮。搬到 danono-studio/PCMate，v1.9.7 以前的版本需要手动下载一次。
-- **1.9.7**：圣诞造型、下雪和音乐盒，游戏录像有缩略图。
-- **1.9.6**：下载太慢时可以改从网页更新，更新说明会用你的语言。
-- **1.9.5**：游戏录像整理、自动使用 Windows 的语言、新功能窗口。
-- **1.9.4**：C 盘空间地图、游戏前准备、硬盘健康提醒。
-- **1.9.3**：修正主题面板被切掉、文本太淡。
-- **1.9.2**：白色和深色毛玻璃外观，关闭程序更安全，设置更不容易坏。
-- **1.9.1**：每页可以切换列表或格子，回收站可以全选。
-- **1.9.0**：清掉的文件改放回收站，找得到官方启动器的燕云十六声，添加意见反馈。
-
-1.8.0 以前的记录在上面的英文区块。
 
 ---
 
