@@ -2,7 +2,7 @@
 
 A free Windows 10 / 11 assistant for gamers. Rate your Where Winds Meet gear, see what fills your drive, check whether your PC can run a game, and clean up without losing files.
 
-**[⬇️ Download the latest version](https://github.com/danono-studio/PCMate/releases/latest)** · Version 2.2 · 64-bit · Traditional Chinese, Simplified Chinese, English
+**[⬇️ Download the latest version](https://github.com/danono-studio/PCMate/releases/latest)** · Version 2.3 · 64-bit · Traditional Chinese, Simplified Chinese, English
 
 ![Home page](https://raw.githubusercontent.com/danono-studio/PCMate/main/docs/en-home.png)
 
@@ -35,12 +35,12 @@ A free Windows 10 / 11 assistant for gamers. Rate your Where Winds Meet gear, se
 ## 📥 How to install
 
 **Installer (recommended)**
-1. Open **[Releases](https://github.com/danono-studio/PCMate/releases/latest)** and download `PCMate_Setup_v2.2_x64.exe`.
+1. Open **[Releases](https://github.com/danono-studio/PCMate/releases/latest)** and download `PCMate_Setup_v2.3_x64.exe`.
 2. Run it and follow the steps. No administrator rights are needed to install; you can pick the folder.
 3. Open PC Mate from the Start menu. To remove it: Settings → Apps → Installed apps → PC Mate.
 
 **Portable (no install)**
-1. Download `PCMate-v2.2-win-x64.zip` from the same page.
+1. Download `PCMate-v2.3-win-x64.zip` from the same page.
 2. Right-click the zip and choose **Extract All**. Do not run it from inside the zip.
 3. Open the folder and run `PCMate.exe`.
 
@@ -74,6 +74,7 @@ Needs Windows 10 (version 2004 or later) or Windows 11, and Microsoft Edge WebVi
 
 ## 🆕 Changelog
 
+- **2.3**: Shows which game version the gear data covers, refuses gear above level 100, exchanges backups with the phone page, privacy page, report button for wrong numbers.
 - **2.2**: Boat cost calculator, Tank and Custom builds, missing affixes no longer raise the gear rating, screenshot picker fixed, clearer Recycle Bin, backups include gear sets and analyses.
 - **2.1**: Two weapons of one type (Bellstrike - Bolt) no longer replace each other, clearer Path and build type choice, weapon type on the weapon slots.
 - **2.0**: Installer (Setup.exe) next to the portable zip. Ink-wash share card with QR code, AI image prompt, min-attack and dual-switch gear rating, compare a new item, AI import of English and Vietnamese names.
