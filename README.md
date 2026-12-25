@@ -1,8 +1,8 @@
-# 🐱 PC Mate
+# PC Mate
 
 A free Windows 10 / 11 assistant for gamers. Rate your Where Winds Meet gear, see what fills your drive, check whether your PC can run a game, and clean up without losing files.
 
-**[⬇️ Download the latest version](https://github.com/danono-studio/PCMate/releases/latest)** · Version 2.3.2 · 64-bit · Traditional Chinese, Simplified Chinese, English
+**[⬇️ Download the latest version](https://github.com/danono-studio/PCMate/releases/latest)** · Version 2.4 · 64-bit · Traditional Chinese, Simplified Chinese, English
 
 ![Home page](https://raw.githubusercontent.com/danono-studio/PCMate/main/docs/en-home.png)
 
@@ -10,6 +10,7 @@ A free Windows 10 / 11 assistant for gamers. Rate your Where Winds Meet gear, se
 
 **Where Winds Meet**
 - 🐲 **Gear rating**: drop in screenshots of your gear to get a rating, the affixes to replace and an estimated damage gain.
+- 🔄 **Retuning advice and spare gear box**: which affix to retune, and the best set from up to 30 spare items.
 - 🎯 **Gameplay analysis**: prepares a prompt and picture sheets for the AI you already use, then keeps the scores and mistakes.
 - 🚢 **Boat cost calculator**: what the Mirage and Radiance Boats still need, and roughly what that costs in seven currencies.
 
@@ -35,12 +36,12 @@ A free Windows 10 / 11 assistant for gamers. Rate your Where Winds Meet gear, se
 ## 📥 How to install
 
 **Installer (recommended)**
-1. Open **[Releases](https://github.com/danono-studio/PCMate/releases/latest)** and download `PCMate_Setup_v2.3.2_x64.exe`.
+1. Open **[Releases](https://github.com/danono-studio/PCMate/releases/latest)** and download `PCMate_Setup_v2.4_x64.exe`.
 2. Run it and follow the steps. No administrator rights are needed to install; you can pick the folder.
 3. Open PC Mate from the Start menu. To remove it: Settings → Apps → Installed apps → PC Mate.
 
 **Portable (no install)**
-1. Download `PCMate-v2.3.2-win-x64.zip` from the same page.
+1. Download `PCMate-v2.4-win-x64.zip` from the same page.
 2. Right-click the zip and choose **Extract All**. Do not run it from inside the zip.
 3. Open the folder and run `PCMate.exe`.
 
@@ -64,7 +65,7 @@ Needs Windows 10 (version 2004 or later) or Windows 11, and Microsoft Edge WebVi
 
 **Why must I update?** Game data and fixes only help if everyone has them. Each download is checked with SHA-256 before it is installed. Without internet, PC Mate works as usual.
 
-**Are the gear rating and damage estimate official?** No. They are based on player sites and player tests, and are meant for boss fights. Data for duels is still being collected.
+**Are the gear rating and damage estimate official?** No. They are based on player sites and player tests, and are meant for boss fights. The duel build has no published target to compare with.
 
 **Will it install drivers or BIOS?** Never. It only links to the maker’s official page.
 
