@@ -2,7 +2,7 @@
 
 A free Windows 10 / 11 assistant for gamers. See what fills your drive, check whether your PC can run a game, plan a new build, and clean up without losing files. Guides for Where Winds Meet and GTA 6 are built in.
 
-**[⬇️ Download the latest version](https://github.com/danono-studio/PCMate/releases/latest)** · Version 2.5.1 · 64-bit · Traditional Chinese, Simplified Chinese, English
+**[⬇️ Download the latest version](https://github.com/danono-studio/PCMate/releases/latest)** · Version 2.5.2 · 64-bit · Traditional Chinese, Simplified Chinese, English
 
 ![Home page](https://raw.githubusercontent.com/danono-studio/PCMate/main/docs/en-home.png)
 
@@ -48,12 +48,12 @@ A free Windows 10 / 11 assistant for gamers. See what fills your drive, check wh
 ## 📥 How to install
 
 **Installer (recommended)**
-1. Open **[Releases](https://github.com/danono-studio/PCMate/releases/latest)** and download `PCMate_Setup_v2.5.1_x64.exe`.
+1. Open **[Releases](https://github.com/danono-studio/PCMate/releases/latest)** and download `PCMate_Setup_v2.5.2_x64.exe`.
 2. Run it and follow the steps. No administrator rights are needed to install; you can pick the folder.
 3. Open PC Mate from the Start menu. To remove it: Settings → Apps → Installed apps → PC Mate.
 
 **Portable (no install)**
-1. Download `PCMate-v2.5.1-win-x64.zip` from the same page.
+1. Download `PCMate-v2.5.2-win-x64.zip` from the same page.
 2. Right-click the zip and choose **Extract All**. Do not run it from inside the zip.
 3. Open the folder and run `PCMate.exe`.
 
